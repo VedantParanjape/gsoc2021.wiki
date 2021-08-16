@@ -57,6 +57,36 @@ All the patches submitted by me that merged can be seen `here <https://git.linux
 7. `gstreamer: Update format specifier in Request Pad template <https://git.linuxtv.org/libcamera.git/commit/?id=0e8d8fbd4e47217c897b410cfe0163b88ae1dade>`_
 8. `test: gstreamer: Add test for gstreamer single stream <https://git.linuxtv.org/libcamera.git/commit/?id=25462474f8bb56153995f44f2f2996673321f871>`_
 
+Notes
+#####
+
+* Use the following command to verify working of multistream
+
+.. code-block::
+
+   gst-launch-1.0 libcamerasrc camera-name="/base/soc/i2c0mux/i2c@1/ov5647@36" name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink`
+
+
+* Use the following command to compile gst code
+
+.. code-block::
+
+   gcc basic-tutorial-3.c -o basic-tutorial-3 `pkg-config --cflags --libs gstreamer-1.0`
+
+
+* Use the following to view camera using libcamerasrc
+
+.. code-block::
+
+   gst-launch-1.0 libcamerasrc camera-name="Camera 1" ! videoconvert ! autovideosink
+
+* Use the following to export gstreamer libcamera element, execute this in libcamera root path
+
+.. code-block::
+
+   export GST_PLUGIN_PATH=$(pwd)/build/src/gstreamer
+
+
 Conclusion
 ##########
 Best to my understanding, all goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
