@@ -1,0 +1,57 @@
+*********
+Libcamera
+********* 
+This is Google Summer of Code 2021 project under Libcamera aimed at achieving:
+1. Add support to Libcamera's gstreamer element to support multistreaming.
+2. Add unit test to test gstreamer element functionality in Libcamera.
+
+Project Details
+###############
+
+* Name: Vedant Paranjape
+* Mentors: Paul Elder, Nicolas Dufresne
+* Organization: Libcamera
+* Code: https://git.linuxtv.org/libcamera.git/
+* Project Page: https://summerofcode.withgoogle.com/projects/#6332672818806784
+* Progress log: https://ve0x10.in/gsoc2021/
+* Midway Blog: https://ve0x10.in/blog/2021/07/19/gsoc-libcamera.html
+
+Brief overview
+##############
+
+The GStreamer libcamera element allows libcamera to be used in GStreamer pipelines. Libcamera supports simultaneous streaming, for example having lower quality one stream for preview, while another higher quality one is used for recording. This project extends support for the GStreamer libcamera element to support this multistreaming.
+
+Usage
+#####
+
+Multistream is supported on devices with IPU enabled camera pipeline and Raspberry Pi. This will only work on those devices.
+1. Install libcamera and gstreamer using this guide: https://libcamera.org/getting-started.html
+2. Run the following command on the terminal ::
+    
+    gst-launch-1.0 libcamerasrc name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink
+
+**If it runs rightly you should see such two windows with camera output as follows:**
+
+.. image:: https://ve0x10.in/blog/assets/gsoc-log-1/multistream-pass.png
+
+Examples
+########
+
+This functionality can be tested using code, the example codes are `here https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples`_
+
+1. `Single Stream <https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples/blob/master/singlestream.c>`_ 
+2. `Multi Stream <https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples/blob/master/multistream.c>`_
+3. `Using Device Provider <https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples/blob/master/device-provider.c>`_
+
+Work Summary
+############
+All the patches submitted by me that merged can be seen `here <https://git.linuxtv.org/libcamera.git/log/?qt=author&q=Vedant+Paranjape>`_
+
+1. `gstreamer: Add error checking in gst_libcamera_src_task_enter() <https://git.linuxtv.org/libcamera.git/commit/?id=1e5cee701781276fb03f18e704a5a6ea8f24eff8>`_
+2. `libcamera: Add OV5647 sensor properties <https://git.linuxtv.org/libcamera.git/commit/?id=1d134197c7af5fd669f833e1c537b7eb3cc5b644>`_
+3. `gstreamer: Added virtual functions needed to support request pads <https://git.linuxtv.org/libcamera.git/commit/?id=53a0d80af0f9983d6bc0d54b0e85403a08721488>`_
+4. `libcamera: Fix the V4L2 pixel format for formats::XBGR8888 <https://git.linuxtv.org/libcamera.git/commit/?id=3715d1b21d9c73a7af56c845db7c8e412e28f5c2>`_
+5. `libcamera: Add pixel format BGRX8888 <https://git.linuxtv.org/libcamera.git/commit/?id=4889464fd82aa11738ce00d9079adec339878f90>`_
+6. `gstreamer: Store group_id in GstLibcameraSrcState <https://git.linuxtv.org/libcamera.git/commit/?id=f573198d3e4200cc8e203ecf638c20f8ed41547a>`_
+7. `gstreamer: Update format specifier in Request Pad template <https://git.linuxtv.org/libcamera.git/commit/?id=0e8d8fbd4e47217c897b410cfe0163b88ae1dade>`_
+8. `test: gstreamer: Add test for gstreamer single stream <https://git.linuxtv.org/libcamera.git/commit/?id=25462474f8bb56153995f44f2f2996673321f871>`_
