@@ -55,3 +55,11 @@ All the patches submitted by me that merged can be seen `here <https://git.linux
 6. `gstreamer: Store group_id in GstLibcameraSrcState <https://git.linuxtv.org/libcamera.git/commit/?id=f573198d3e4200cc8e203ecf638c20f8ed41547a>`_
 7. `gstreamer: Update format specifier in Request Pad template <https://git.linuxtv.org/libcamera.git/commit/?id=0e8d8fbd4e47217c897b410cfe0163b88ae1dade>`_
 8. `test: gstreamer: Add test for gstreamer single stream <https://git.linuxtv.org/libcamera.git/commit/?id=25462474f8bb56153995f44f2f2996673321f871>`_
+
+Conclusion
+##########
+Best to my understanding, all goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
+
+It has been a really great experience for me. I have learned so much in these 10 weeks, which will surely help me achieve my future goals in life. I would like to thank Libcamera and Google for giving me such an amazing opportunity. Furthermore, I would also like to thank my mentors Paul and Nicolas for helping me out and supporting me throughout the project, also the members of Libcamera community, namely Laurent, Kieran, Umang and Kaaira.
+
+On an ending note, if my words or actions hurt anyone, I am extremely sorry 😃.
