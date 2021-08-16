@@ -2,6 +2,7 @@
 Libcamera
 ********* 
 This is Google Summer of Code 2021 project under Libcamera aimed at achieving:
+
 1. Add support to Libcamera's gstreamer element to support multistreaming.
 2. Add unit test to test gstreamer element functionality in Libcamera.
 
