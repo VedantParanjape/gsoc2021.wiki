@@ -12,7 +12,7 @@ Project Details
 * Name: Vedant Paranjape
 * Mentors: Paul Elder, Nicolas Dufresne
 * Organization: Libcamera
-* Code: https://git.linuxtv.org/libcamera.git/
+* Code: https://git.libcamera.org/libcamera/libcamera.git/
 * Project Page: https://summerofcode.withgoogle.com/projects/#6332672818806784
 * Progress log: https://ve0x10.in/gsoc2021/
 * Midway Blog: https://ve0x10.in/blog/2021/07/19/gsoc-libcamera.html
