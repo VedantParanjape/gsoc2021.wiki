@@ -53,7 +53,7 @@ Multistream is supported on devices with IPU3, rkisp1 and raspberrypi camera pip
 Examples
 ########
 
-This functionality can be tested using code, the example codes are `here https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples`_
+This functionality can be tested using code, the example codes are `here <https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples>`_
 
 1. `Single Stream <https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples/blob/master/singlestream.c>`_ 
 2. `Multi Stream <https://github.com/VedantParanjape/gstreamer-libcamerasrc-examples/blob/master/multistream.c>`_
