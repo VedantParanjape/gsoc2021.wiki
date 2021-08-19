@@ -25,10 +25,13 @@ The GStreamer libcamera element allows libcamera to be used in GStreamer pipelin
 Usage
 #####
 
-Multistream is supported on devices with IPU enabled camera pipeline and Raspberry Pi. This will only work on those devices.
+Multistream is supported on devices with IPU3, rkisp1 and raspberrypi camera pipeline. This will only work on those devices.
+
 1. Install libcamera and gstreamer using this guide: https://libcamera.org/getting-started.html
-2. Run the following command on the terminal ::
-    
+2. Run the following command on the terminal 
+
+::
+
     gst-launch-1.0 libcamerasrc name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink
 
 **If it runs rightly you should see such two windows with camera output as follows:**
