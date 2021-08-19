@@ -1,3 +1,4 @@
+
 Libcamera
 ========= 
 This is Google Summer of Code 2021 project under Libcamera aimed at achieving:
@@ -60,16 +61,16 @@ This functionality can be done programmatically, the example codes are `here <ht
 
 Work Summary
 ------------
-All the patches submitted by me that merged can be seen `here <https://git.linuxtv.org/libcamera.git/log/?qt=author&q=Vedant+Paranjape>`_
+All the patches submitted by me that merged can be seen `here <https://git.libcamera.org/libcamera/libcamera.git/log/?qt=grep&q=Vedant+Paranjape>`_
 
-1. `gstreamer: Add error checking in gst_libcamera_src_task_enter() <https://git.linuxtv.org/libcamera.git/commit/?id=1e5cee701781276fb03f18e704a5a6ea8f24eff8>`_
-2. `libcamera: Add OV5647 sensor properties <https://git.linuxtv.org/libcamera.git/commit/?id=1d134197c7af5fd669f833e1c537b7eb3cc5b644>`_
-3. `gstreamer: Added virtual functions needed to support request pads <https://git.linuxtv.org/libcamera.git/commit/?id=53a0d80af0f9983d6bc0d54b0e85403a08721488>`_
-4. `libcamera: Fix the V4L2 pixel format for formats::XBGR8888 <https://git.linuxtv.org/libcamera.git/commit/?id=3715d1b21d9c73a7af56c845db7c8e412e28f5c2>`_
-5. `libcamera: Add pixel format BGRX8888 <https://git.linuxtv.org/libcamera.git/commit/?id=4889464fd82aa11738ce00d9079adec339878f90>`_
-6. `gstreamer: Store group_id in GstLibcameraSrcState <https://git.linuxtv.org/libcamera.git/commit/?id=f573198d3e4200cc8e203ecf638c20f8ed41547a>`_
-7. `gstreamer: Update format specifier in Request Pad template <https://git.linuxtv.org/libcamera.git/commit/?id=0e8d8fbd4e47217c897b410cfe0163b88ae1dade>`_
-8. `test: gstreamer: Add test for gstreamer single stream <https://git.linuxtv.org/libcamera.git/commit/?id=25462474f8bb56153995f44f2f2996673321f871>`_
+1. `gstreamer: Add error checking in gst_libcamera_src_task_enter() <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=1e5cee701781276fb03f18e704a5a6ea8f24eff8>`_
+2. `libcamera: Add OV5647 sensor properties <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=1d134197c7af5fd669f833e1c537b7eb3cc5b644>`_
+3. `gstreamer: Added virtual functions needed to support request pads <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=53a0d80af0f9983d6bc0d54b0e85403a08721488>`_
+4. `libcamera: Fix the V4L2 pixel format for formats::XBGR8888 <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=3715d1b21d9c73a7af56c845db7c8e412e28f5c2>`_
+5. `libcamera: Add pixel format BGRX8888 <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=4889464fd82aa11738ce00d9079adec339878f90>`_
+6. `gstreamer: Store group_id in GstLibcameraSrcState <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=f573198d3e4200cc8e203ecf638c20f8ed41547a>`_
+7. `gstreamer: Update format specifier in Request Pad template <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=0e8d8fbd4e47217c897b410cfe0163b88ae1dade>`_
+8. `test: gstreamer: Add test for gstreamer single stream <https://git.libcamera.org/libcamera/libcamera.git/commit/?id=25462474f8bb56153995f44f2f2996673321f871>`_
 
 Notes
 -----
@@ -107,4 +108,4 @@ All goals that were originally proposed have been completed. I will continue to 
 
 It has been a really great experience for me. I have learned so much in these 10 weeks, which will surely help me achieve my future goals in life. I would like to thank libcamera and Google for giving me such an amazing opportunity. Furthermore, I would also like to thank my mentors Paul and Nicolas for helping me out and supporting me throughout the project, also the members of Libcamera community, namely Laurent, Kieran, Umang and Jacopo.
 
-On an ending note, if my words or actions hurt anyone, I am extremely sorry 
+On an ending note, if my words or actions hurt anyone, I am extremely sorry !
