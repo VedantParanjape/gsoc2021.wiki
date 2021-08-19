@@ -32,18 +32,19 @@ Multistream is supported on devices with IPU3, rkisp1 and raspberrypi camera pip
 
     ::
 
-        export GST_PLUGIN_PATH=$(pwd)/build/src/gstreamer
+     export GST_PLUGIN_PATH=$(pwd)/build/src/gstreamer
 
-3. Install gst-plugins-bad as follows: 
+3. Install gst-plugins-bad as follows 
 
     ::
-        sudo apt install gstreamer1.0-plugins-bad
+
+     sudo apt install gstreamer1.0-plugins-bad
 
 4. Run the following command on the terminal 
 
     ::
 
-        gst-launch-1.0 libcamerasrc name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink
+     gst-launch-1.0 libcamerasrc name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink
 
 **If it runs correctly, you should see such two windows with camera output as follows:**
 
@@ -76,29 +77,29 @@ Notes
 
 * Use the following command to verify working of multistream
 
-.. code-block::
+    ::
 
-   gst-launch-1.0 libcamerasrc camera-name="/base/soc/i2c0mux/i2c@1/ov5647@36" name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink`
+     gst-launch-1.0 libcamerasrc camera-name="/base/soc/i2c0mux/i2c@1/ov5647@36" name=src src.src ! queue ! videoconvert ! autovideosink src.src_0 ! queue ! videoconvert ! autovideosink`
 
 
 * Use the following command to compile gst code
 
-.. code-block::
+    ::
 
-   gcc basic-tutorial-3.c -o basic-tutorial-3 `pkg-config --cflags --libs gstreamer-1.0`
+     gcc basic-tutorial-3.c -o basic-tutorial-3 `pkg-config --cflags --libs gstreamer-1.0`
 
 
 * Use the following to view camera using libcamerasrc
 
-.. code-block::
+    ::
 
-   gst-launch-1.0 libcamerasrc camera-name="Camera 1" ! videoconvert ! autovideosink
+     gst-launch-1.0 libcamerasrc camera-name="Camera 1" ! videoconvert ! autovideosink
 
 * Use the following to export gstreamer libcamera element, execute this in libcamera root path
 
-.. code-block::
+    ::
 
-   export GST_PLUGIN_PATH=$(pwd)/build/src/gstreamer
+     export GST_PLUGIN_PATH=$(pwd)/build/src/gstreamer
 
 
 Conclusion
@@ -107,4 +108,4 @@ Best to my understanding, all goals that were originally proposed have been comp
 
 It has been a really great experience for me. I have learned so much in these 10 weeks, which will surely help me achieve my future goals in life. I would like to thank Libcamera and Google for giving me such an amazing opportunity. Furthermore, I would also like to thank my mentors Paul and Nicolas for helping me out and supporting me throughout the project, also the members of Libcamera community, namely Laurent, Kieran and Umang.
 
-On an ending note, if my words or actions hurt anyone, I am extremely sorry 😃.
+On an ending note, if my words or actions hurt anyone, I am extremely sorry 
