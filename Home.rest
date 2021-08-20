@@ -1,17 +1,17 @@
 
 Libcamera
 ========= 
-This is Google Summer of Code 2021 project under Libcamera aimed at achieving:
+This is Google Summer of Code 2021 project under libcamera aimed at achieving:
 
-1. Add support to Libcamera's gstreamer element to support multistreaming.
-2. Add unit test to test gstreamer element functionality in Libcamera.
+1. Add support to libcamera's gstreamer element to support multistreaming.
+2. Add unit test to test gstreamer element functionality in libcamera.
 
 Project Details
 ---------------
 
 * Name: Vedant Paranjape
 * Mentors: Paul Elder, Nicolas Dufresne
-* Organization: Libcamera
+* Organization: libcamera
 * Code: https://git.libcamera.org/libcamera/libcamera.git/
 * Project Page: https://summerofcode.withgoogle.com/projects/#6332672818806784
 * Progress log: https://ve0x10.in/gsoc2021/
@@ -20,21 +20,23 @@ Project Details
 Brief overview
 --------------
 
-The GStreamer libcamera element allows libcamera to be used in GStreamer pipelines. Libcamera supports simultaneous streaming, for example having lower quality one stream for preview, while another higher quality one is used for recording. This project extends support for the GStreamer libcamera element to support this multistreaming.
+The GStreamer libcamera element allows libcamera to be used in GStreamer pipelines. libcamera supports simultaneous streaming, for example having lower quality one stream for preview, while another higher quality one is used for recording. This project extends support for the GStreamer libcamera element to support this multistreaming.
 
 Usage
 -----
 
-Multistream is supported on devices with IPU3, rkisp1 and raspberrypi camera pipeline. This will only work on those devices.
+Multistream is supported on IPU3, RockChip RK3399, Raspberry Pi 3 and 4 devices camera pipeline. This will only work on those devices.
 
 1. Install libcamera and gstreamer using this guide: https://libcamera.org/getting-started.html
-2. If gstreamer element isn't installed system wide, set the environment variable specifying the location:
+2. If the gstreamer element isn't installed system wide, set the environment variable specifying the location:
 
     ::
 
-     export GST_PLUGIN_PATH=$(pwd)/build/src/gstreamer
+     export GST_PLUGIN_PATH=$BUILDPATH/build/src/gstreamer
 
-3. Install gst-plugins-bad as follows 
+     # here $BUILDPATH points to the build directory.
+
+3. Install gst-plugins-bad as follows, it is required for autovideosink
 
     ::
 
