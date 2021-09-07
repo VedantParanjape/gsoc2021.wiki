@@ -1,5 +1,5 @@
 
-Libcamera
+libcamera
 ========= 
 This is Google Summer of Code 2021 project under libcamera aimed at achieving:
 
